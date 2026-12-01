@@ -111,8 +111,8 @@
 
 /* Google Shopping campaign view */
 .channel-sidebar nav button:has(+ button.selected){font-weight:600}
-.channel-sidebar nav button:nth-child(3){padding-left:34px;font-size:11px}
-.channel-sidebar nav button:nth-child(3) .channel-dot{width:6px;height:6px;box-shadow:0 0 0 2px #fbe4ec}
+.channel-sidebar nav button:is(:nth-child(3),:nth-child(4),:nth-child(5)){padding-left:34px;font-size:11px}
+.channel-sidebar nav button:is(:nth-child(3),:nth-child(4),:nth-child(5)) .channel-dot{width:6px;height:6px;box-shadow:0 0 0 2px #fbe4ec}
 .single-page .shopping-campaign-info{display:flex;justify-content:space-between;gap:18px;align-items:center;margin:4px 0 20px;padding:18px 22px;border:1px solid #eceef2;background:#fff;border-radius:15px}
 .shopping-campaign-info>div:first-child{display:flex;flex-direction:column;gap:5px}
 .shopping-campaign-label{font-size:10px;letter-spacing:1.2px;color:#f27999;font-weight:800}
