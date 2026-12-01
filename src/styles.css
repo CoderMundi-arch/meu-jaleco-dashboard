@@ -108,3 +108,16 @@
 .single-page .login-form button:focus-visible{outline:3px solid #efa9c0;outline-offset:3px}
 @media(max-width:800px){.single-page .login-panel{margin:22px auto 0;padding:24px 20px;border-radius:16px}.single-page .login-panel>p{margin-bottom:22px}.single-page .login-form{gap:12px}.single-page .login-form button{margin-top:12px;min-height:52px}.single-page .login-form input{min-height:52px}}
 @media(max-width:390px){.single-page .login-panel{padding:22px 16px}.single-page .login-panel h2{font-size:20px}}
+
+/* Google Shopping campaign view */
+.channel-sidebar nav button:has(+ button.selected){font-weight:600}
+.channel-sidebar nav button:nth-child(3){padding-left:34px;font-size:11px}
+.channel-sidebar nav button:nth-child(3) .channel-dot{width:6px;height:6px;box-shadow:0 0 0 2px #fbe4ec}
+.single-page .shopping-campaign-info{display:flex;justify-content:space-between;gap:18px;align-items:center;margin:4px 0 20px;padding:18px 22px;border:1px solid #eceef2;background:#fff;border-radius:15px}
+.shopping-campaign-info>div:first-child{display:flex;flex-direction:column;gap:5px}
+.shopping-campaign-label{font-size:10px;letter-spacing:1.2px;color:#f27999;font-weight:800}
+.shopping-campaign-info strong{color:#23304a;font-size:17px}
+.shopping-campaign-info small{color:#8a95a6;font-size:12px;line-height:1.5}
+.shopping-campaign-status{flex-shrink:0;font-size:11px;font-weight:700;border-radius:50px;padding:9px 12px;background:#fdf0f5;color:#ca6484}
+.shopping-disclaimer{padding:12px 16px;margin:0 0 18px;border-radius:11px;border:1px solid #eceef2;background:#fff;color:#8993a4;font-size:12px;line-height:1.5}
+@media(max-width:800px){.single-page .shopping-campaign-info{flex-direction:column;align-items:flex-start;padding:16px;gap:12px}.shopping-campaign-info strong{font-size:15px}.shopping-campaign-status{max-width:100%}}
